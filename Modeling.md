@@ -9,7 +9,7 @@ Some common variables used are:
 Abbreviation | Variable | Description
 ----|----|---
 VRH | Vehicle Revenue Hours | Hours traveled while in service
-VRM | Vehicle Revenue Miles | Miles traveld while in service
+VRM | Vehicle Revenue Miles | Miles traveled while in service
 UPT | Unlinked Passenger Trips | Origin-destination pairs
 
 
