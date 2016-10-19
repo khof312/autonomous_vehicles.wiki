@@ -13,7 +13,7 @@ VRM | Vehicle Revenue Miles | Miles traveld while in service
 UPT | Unlinked Passenger Trips | Origin-destination pairs
 
 
-Helpful is the Federal Transit Administration's [glossary](https://www.transit.dot.gov/ntd/national-transit-database-ntd-glossary).
+One helpful resource is the Federal Transit Administration's [glossary](https://www.transit.dot.gov/ntd/national-transit-database-ntd-glossary).
 
 # Travel costs
 [Anderson (2013)](http://www.nber.org/papers/w18757) weights time spent waiting at a higher cost than time in free-flow traffic.
