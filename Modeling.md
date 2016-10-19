@@ -1,7 +1,7 @@
 # Unit of Analysis
-Ben-Akiva identifies three ways of modeling travel activity:
-![](https://github.com/khof312/autonomous_vehicles/blob/master/figures/modeling_travel_behavior.PNG)
-Source: [Ben-Akiva 2008](https://ocw.mit.edu/courses/civil-and-environmental-engineering/1-201j-transportation-systems-analysis-demand-and-economics-fall-2008/lecture-notes/MIT1_201JF08_lec05.pdf)
+Ben-Akiva identifies three ways of modeling travel activity:   
+<img src = "https://github.com/khof312/autonomous_vehicles/blob/master/figures/modeling_travel_behavior.PNG" width="50%">    
+Source: [Ben-Akiva (2008)](https://ocw.mit.edu/courses/civil-and-environmental-engineering/1-201j-transportation-systems-analysis-demand-and-economics-fall-2008/lecture-notes/MIT1_201JF08_lec05.pdf)
 
 # Variables of Interest
 Some common variables used are:
