@@ -1,1 +1,1 @@
-regulation
+This is a place to put short summaries and links to reglatory articles, along with brief answers to the regulatory questions we raise and answer through the project. 
