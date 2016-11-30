@@ -6,6 +6,11 @@ Here is the scheme for how the files relate to each other:
 
 Variable| Contents| Notes
 ----|----|---
-HOUSEID | HH eight-digit ID number |
-HHRESP | Person ID number of household respondent |
-PERSONID | Person ID number
+HOUSEID | Household ID number |
+PERSONID | Person ID number|
+VEHID | Vehicle ID number|
+TDTRPNUM | Trip number |
+
+From the NHTS user guide:
+
+> Each unit (e.g., households, persons) in the survey has its unique identification number (ID). Specifically, each household is identified by a unique eight digit household ID (HOUSEID). Within each household, household members are identified by a two digit person number (PERSONID) and, similarly, household vehicles are identified by a two digit vehicle number (VEHID). Again, trips taken by an individual are numbered by a trip number (TDTRPNUM) for a travel day trip.
