@@ -1,6 +1,6 @@
 The NHTS user guide is available [here](http://nhts.ornl.gov/2009/pub/UsersGuideV2.pdf).    
 The Codebook is available [here](http://nhts.ornl.gov/2009/pub/Codebook.pdf).    
-The Questionnaire is available [here](http://nhts.ornl.gov/2009/pub/QuestionnaireFieldDocuments2009.pdf)
+The Questionnaire is available [here](http://nhts.ornl.gov/2009/pub/QuestionnaireFieldDocuments2009.pdf).
 
 # Linking Different Datasets
 Here is the scheme for how the files relate to each other:
